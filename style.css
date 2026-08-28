@@ -1,0 +1,15 @@
+:root { color-scheme: dark; font: 16px system-ui, sans-serif; }
+body { margin: 0; background: #071a2b; color: #e8f2ff; }
+main { max-width: 960px; margin: auto; padding: 2rem 1rem; text-align: center; }
+h1 { color: #69d2ff; margin-top: 0; }
+.boards { display: flex; flex-wrap: wrap; gap: 2rem; justify-content: center; }
+h2 { font-size: 1rem; }
+.board { display: grid; grid-template-columns: repeat(10, 2.25rem); gap: 2px; }
+.cell { aspect-ratio: 1; border: 1px solid #245070; background: #0d3552; color: #fff; font-size: 1.1rem; }
+button { cursor: pointer; }
+.cell.ship { background: #3e647b; }
+.cell.hit { background: #b83245; }
+.cell.miss { background: #174467; color: #92c7e6; }
+#computer-board .cell:not(:disabled):hover { background: #1e729b; }
+button#new-game { margin-top: 2rem; padding: .6rem 1.2rem; }
+@media (max-width: 520px) { .board { grid-template-columns: repeat(10, 1.75rem); } }

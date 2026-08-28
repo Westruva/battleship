@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Battleships</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <main>
+      <h1>Battleships</h1>
+      <p id="status">Your fleet is ready. Fire at the enemy fleet.</p>
+      <section class="boards">
+        <div><h2>Your fleet</h2><div id="player-board" class="board"></div></div>
+        <div><h2>Enemy waters</h2><div id="computer-board" class="board"></div></div>
+      </section>
+      <button id="new-game">New game</button>
+    </main>
+    <script type="module" src="game.js"></script>
+  </body>
+</html>
